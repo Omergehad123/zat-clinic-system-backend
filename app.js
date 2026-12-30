@@ -17,6 +17,7 @@ const expenseRoutes = require('./routes/expense.routes');
 const transactionRoutes = require('./routes/transaction.routes');
 const reportRoutes = require('./routes/report.routes');
 const auditLogRoutes = require('./routes/auditLog.routes');
+const partnerRoutes = require('./routes/partner.routes');
 
 const app = express();
 
@@ -65,6 +66,7 @@ app.use('/api/expenses', expenseRoutes);
 app.use('/api/transactions', transactionRoutes);
 app.use('/api/reports', reportRoutes);
 app.use('/api/audit-logs', auditLogRoutes);
+app.use('/api/partners', partnerRoutes);
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
